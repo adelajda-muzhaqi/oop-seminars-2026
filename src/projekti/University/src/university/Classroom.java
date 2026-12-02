@@ -1,7 +1,7 @@
 package university;
-
+ 
 public class Classroom {
-
+ 
     private final String roomNumber;
     private final String building;
     private final int capacity;
@@ -17,7 +17,7 @@ public class Classroom {
         this.hasProjector = hasProjector;
     }
 
-    public String getRoomNumber() {
+    public String getRoomNumber() { 
         return roomNumber;
     }
 
@@ -62,4 +62,4 @@ public class Classroom {
     public String toString() {
         return location() + " (" + capacity + " seats" + (hasProjector ? ", projector" : "") + ")";
     }
-} 
+}  
