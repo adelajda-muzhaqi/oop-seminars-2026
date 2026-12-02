@@ -12,5 +12,8 @@ public class UniversityApp {
 		System.out.println(ada.equals(same));
 
 	}
+
+Student ada = new Student("Ada Lovelace", 3.9, 2024);
+Course java = new Course("CS101", "Programming in Java", 6, "Fall 2026");
+Course maths = new Course("MA101", "Discrete Mathematics", 5, "Fall 2026");
 }
-  
