@@ -89,7 +89,7 @@ public class UniversityConsole {
                      for (Course c : student.getCourses()) {
                          System.out.println("  " + c);
                       }
-                    break;
+                     break;
                 }
 
                 case 0: {
