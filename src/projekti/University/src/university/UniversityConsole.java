@@ -98,7 +98,7 @@ public class UniversityConsole {
                     break;
                 }
 
-                default: {
+                 default: {
                     System.out.println("Unknown option.");
                     break;
                 }
