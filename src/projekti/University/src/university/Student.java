@@ -132,7 +132,7 @@ public class Student {
 	        if (courses.contains(course)) {
 	        	throw new IllegalArgumentException();}
 	        courses.add(course);
-	        return true;
+ 	        return true;
 	    }
 
 	    public boolean hasCourse(String courseCode) {

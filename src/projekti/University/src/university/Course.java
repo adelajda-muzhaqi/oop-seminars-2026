@@ -58,7 +58,7 @@ public class Course {
     }
     
     public String getSemester() {
-        return semester;
+         return semester;
     }
     
     // Setters
