@@ -85,7 +85,7 @@ public class UniversityConsole {
                         break;
                     }
 
-                    System.out.println("Transcript for " + student.getName());
+                     System.out.println("Transcript for " + student.getName());
                     for (Course c : student.getCourses()) {
                         System.out.println("  " + c);
                     }
